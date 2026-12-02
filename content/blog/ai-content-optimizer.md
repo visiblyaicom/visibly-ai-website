@@ -7,40 +7,41 @@ readTime: "4 min read"
 
 ## What does the AI Content Optimizer do?
 
-The **AI Content Optimizer** is a Pro feature in Visibly AI that reads your post content, identifies which of the [10 AEO signals](/blog/10-signals-ai-citation) you are failing, and returns specific suggestions for fixing them — written in your content's voice, ready to copy and paste directly into your post.
+The **AI Content Optimizer** is a Pro feature in Visibly AI that reads your post content, identifies which of the [10 AEO signals](/blog/10-signals-ai-citation) you are failing, and returns specific suggestions for fixing them, written in your content's voice and ready to copy into your post.
 
-It does not give generic advice. It reads your actual post and tells you: here is a question-format heading you could replace this section title with, here is a short direct answer to add under it, here is FAQ schema you could add based on what your post covers.
+It does not give generic advice. It reads your actual post and tells you, for example: here is a title that matches your target question, here is a paragraph that answers it directly, here is where a statistic would strengthen this claim. Where a fact is needed, it marks the spot for you to add a real source. It never invents numbers or quotes.
 
 ## How do you run it?
 
 Open any post in the Gutenberg editor. In the Visibly AI sidebar, scroll to the **AI Content Optimizer** panel. Click **Analyze with AI**.
 
-The analysis takes 10–20 seconds. Results appear as suggestion cards — one per failing signal. Each card includes a specific fix you can copy directly into your post or insert with one click.
+The analysis takes 10–20 seconds. Results appear as suggestion cards, one per failing signal. Each card includes a specific fix you can copy into your post or insert with one click.
 
 ## What signals does it cover?
 
-The optimizer covers all [10 AEO signals](/blog/10-signals-ai-citation):
+The optimizer covers the content signals among the [10 AEO signals](/blog/10-signals-ai-citation):
 
-- Question-format headings
-- Short direct answers (40–60 words)
-- FAQ schema markup
+- Title matches the target question
+- Opening paragraph answers it
+- One paragraph answers it directly
+- Statistics
+- Quotes and cited sources
 - Defined terms
-- Article schema
-- Word count
 - Meta description
 - Heading hierarchy
-- Table or comparison format
-- Author bio
+- Comparison tables
 
-For each failing signal, it generates a targeted suggestion based on your post's content — not a generic template.
+The tenth signal, AI search bot access, is a site setting rather than something to rewrite, so the score shows the fix directly.
+
+For each failing signal, it generates a targeted suggestion based on your post's content, not a generic template.
 
 ## Does it work without Google Search Console?
 
-Yes. The optimizer works on any post immediately — no GSC connection required. It analyzes your content structure and returns signal-based suggestions.
+Yes. The optimizer works on any post immediately, with no GSC connection required. It analyzes your content structure and returns signal-based suggestions.
 
-If you connect Google Search Console, suggestions become keyword-aware. The optimizer will see which queries your post already ranks for and tailor its suggestions to help you rank better for those specific terms. For example, if your post ranks at position 14 for "how to build a morning routine," the optimizer will focus on the signals most likely to push that query onto page 1.
+If you connect Google Search Console, suggestions become keyword-aware. The optimizer will see which queries your post already ranks for and tailor its suggestions to help you rank better for those specific terms. For example, if your post appears at position 14 for "how to build a morning routine," the optimizer will check whether your title and answer paragraph actually match that query.
 
-GSC connection is optional — the optimizer is useful without it, and more powerful with it.
+GSC connection is optional. The optimizer is useful without it and more powerful with it.
 
 ## How many analyses do I get per month?
 
@@ -52,6 +53,5 @@ Your usage count is shown in the sidebar under the Analyze button.
 
 Suggestion cards appear in the sidebar. From each card you can:
 
-- **Copy** the suggestion text to paste it wherever you want in your post
-- **Insert into post** — drops the content directly into the editor at the cursor position (for text suggestions)
-- **Insert into Schema panel** — for FAQ suggestions, writes the Q&A pairs directly into the Schema Markup panel (no copy/paste needed)
+- **Copy:** the suggestion text to paste it wherever you want in your post
+- **Insert into post:** drops the content into the editor at the cursor position

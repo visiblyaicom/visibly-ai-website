@@ -2,11 +2,20 @@ const FREE_FEATURES = [
   {
     icon: (
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+      </svg>
+    ),
+    title: 'Visibility Scorer',
+    description: 'A 0–100 score in your editor, built on 2026 research into what ChatGPT, Perplexity and Google AI answers cite: does the post answer your target question, and does it carry evidence AI can quote. Tells you exactly what to fix.',
+  },
+  {
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25z" />
       </svg>
     ),
-    title: 'llms.txt Auto-Generator',
-    description: 'Automatically builds and maintains an llms.txt file at your site root — the emerging standard for telling AI engines what your site is about. Zero configuration.',
+    title: 'AI Search Bot Check',
+    description: 'Checks robots.txt, your search visibility setting and noindex for the bots ChatGPT, Perplexity, Claude and Google use to find pages. If they can\'t reach a post, nothing else matters.',
   },
   {
     icon: (
@@ -14,17 +23,8 @@ const FREE_FEATURES = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
       </svg>
     ),
-    title: 'Schema Markup Wizard',
-    description: 'Add FAQ, HowTo, and Article structured data right from the Gutenberg sidebar — no code, no shortcodes. JSON-LD is injected automatically on publish.',
-  },
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
-      </svg>
-    ),
-    title: 'Visibility Scorer',
-    description: '8-signal score from 0–100 directly in your editor. Exactly like Yoast\'s traffic light — but scoring for AI citability, not just keyword density. Tells you exactly what to fix.',
+    title: 'Schema & llms.txt',
+    description: 'Add Article, FAQ and HowTo structured data from the sidebar with no code. Also generates an llms.txt file automatically: cheap to keep, though no major AI engine has said it reads one.',
   },
   {
     icon: (
@@ -33,7 +33,7 @@ const FREE_FEATURES = [
       </svg>
     ),
     title: 'Meta Description Editor',
-    description: 'A native meta description field in the sidebar — no Yoast required. With live character count, quality feedback, and auto-detection of other SEO plugins.',
+    description: 'A native meta description field in the sidebar, no Yoast required. With live character count, quality feedback, and auto-detection of other SEO plugins.',
   },
 ]
 

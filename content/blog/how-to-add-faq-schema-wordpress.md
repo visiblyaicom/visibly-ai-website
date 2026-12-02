@@ -1,68 +1,57 @@
 ---
-title: "How to Add FAQ Schema to WordPress (For SEO and AI Search)"
+title: "How to Add FAQ Schema to WordPress (and Whether You Still Should)"
 date: "2026-06-21"
-description: "FAQ schema markup tells search engines and AI answer engines exactly what questions your page answers. Here's how to add it to WordPress without touching code."
-readTime: "7 min read"
+description: "How to add FAQ schema to WordPress without code, and what it does in 2026: Google stopped showing FAQ rich results on May 7, 2026, and the research finds no effect on AI citations. Here's when it is still worth adding."
+readTime: "6 min read"
 ---
 
-## What is FAQ schema?
+## Should you still add FAQ schema to WordPress?
 
-**FAQ schema** is structured data you add to a WordPress page or post that explicitly lists the questions your content answers and the answers to those questions. It is written in JSON-LD format and placed in your page's HTML so search engines and AI answer engines can read it directly — without parsing your full content.
+For most posts, no longer as a priority. Google stopped showing FAQ rich results on May 7, 2026, and a 2026 study of 468,037 AI citations found no effect from FAQ blocks or schema markup once pages on the same site were compared ([Chen and Koudas, 2026](https://arxiv.org/abs/2610.15033)). FAQ markup is still valid and does no harm, so you don't need to remove it. If you want to add it, this guide shows how.
 
-FAQ schema is one of the most powerful structured data types for both traditional SEO and [AEO (Answer Engine Optimization)](/blog/what-is-aeo). Google uses it for rich results in search. AI engines like ChatGPT and Perplexity use it to extract answers directly.
+**FAQ schema:** structured data in JSON-LD format that lists the questions a page answers and the answer to each.
 
-## Why does FAQ schema matter for AI search?
+## What changed with FAQ rich results?
 
-AI answer engines are designed to extract answers to questions. When you add FAQ schema to your page, you give them a machine-readable list of questions and answers — removing all ambiguity about what your content covers and what the answers are.
+Google limited FAQ rich results to government and health sites in 2023, then stopped showing them for everyone on May 7, 2026, and removed the FAQ documentation in June 2026 ([Google Search Central updates](https://developers.google.com/search/updates)). Google also says its AI Overviews and AI Mode need no special schema ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
 
-Without FAQ schema, an AI engine has to infer which parts of your page answer which questions. With FAQ schema, it can read the Q&A pairs directly. This makes your content significantly more likely to be cited when someone asks a related question in ChatGPT or Perplexity.
+## What gets content cited by AI instead?
 
-It is one of the [10 AEO signals](/blog/10-signals-ai-citation) that most strongly correlates with AI citation.
+Matching the question someone asks and backing the answer with evidence. A paragraph that closely answers the query was linked to 15.5% more citations in the 2026 study, and adding statistics and quotations lifted visibility in AI answers by roughly 30 to 40% in the original GEO experiments ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)). The [10 signals guide](/blog/10-signals-ai-citation) covers each one.
 
-## When should you add FAQ schema to a post?
-
-Add FAQ schema to any post that has a genuine question-and-answer structure — where you are directly answering specific questions that your audience is likely to ask. Good candidates include:
-
-- Posts with question-format H2 or H3 headings
-- "What is X?" or "How does X work?" explainer posts
-- Comparison posts that answer "Which is better?"
-- Resource or guide posts with multiple distinct questions
-
-Do not add FAQ schema to posts that are not structured around questions — a narrative post or a product review without Q&A sections will not benefit, and adding irrelevant schema can confuse search engines.
-
-Not sure which schema type to use? See the [full guide to FAQ vs HowTo vs Article schema](/blog/faq-vs-howto-vs-article-schema).
+A visible FAQ section on the page can still help readers. Just write each answer as a complete, self-contained paragraph, because that is what an engine can lift.
 
 ## How do you add FAQ schema to WordPress without code?
 
-The easiest way is to use the Schema Markup panel in **Visibly AI**. It is a free feature built into the Gutenberg editor sidebar.
+The easiest way is the Schema Markup panel in **Visibly AI**, a free plugin that works in the block editor and the Classic Editor.
 
 ### Step 1: Install Visibly AI
 
-Install it free from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/). Activate it in your WordPress dashboard under Plugins.
+Install it free from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/) and activate it under Plugins.
 
-### Step 2: Open a post in Gutenberg
+### Step 2: Open the Visibly AI panel
 
-Open any post or page in the Gutenberg editor. You will see the Visibly AI panel in the right sidebar. Click the star icon to open it if it is not already visible.
+Open any post in the editor and click the Visibly AI icon in the top toolbar to open its sidebar.
 
-### Step 3: Open the Schema Markup panel
+### Step 3: Choose FAQ
 
-Scroll down in the Visibly AI sidebar to the Schema Markup section. Select **FAQ** from the schema type dropdown.
+In the Schema Markup section, select **FAQ** from the schema type dropdown.
 
 ### Step 4: Add your questions and answers
 
-Click "Add FAQ pair" and enter your question and answer. Add as many pairs as your post covers — typically 3–8 is a good range. Each answer should be 40–100 words: long enough to be complete, short enough to be extractable by AI engines.
+Click **+ Add Question** and enter each question and answer. Use questions and answers that appear on the page itself, since structured data should match visible content.
 
-### Step 5: Save
+### Step 5: Save the post
 
-Click Save Schema. Visibly AI writes the JSON-LD structured data to your post automatically. You do not need to touch any code or template files.
+Save or update the post. Visibly AI adds the JSON-LD to the page automatically. You don't need to touch any code or template files.
 
-### Step 6: Verify it worked
+### Step 6: Check the markup
 
-After saving and publishing, you can verify your FAQ schema using Google's [Rich Results Test](https://search.google.com/test/rich-results). Paste your page URL and confirm the FAQ structured data appears.
+Open the published post, view the page source and search for `FAQPage`, or paste the URL into the [Schema Markup Validator](https://validator.schema.org/).
 
 ## How do you add FAQ schema to WordPress manually?
 
-If you prefer to add it without a plugin, you can add the JSON-LD directly to your post's HTML.
+Add the JSON-LD to the post yourself.
 
 ### The JSON-LD format
 
@@ -76,15 +65,7 @@ If you prefer to add it without a plugin, you can add the JSON-LD directly to yo
       "name": "What is FAQ schema?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "FAQ schema is structured data that tells search engines and AI answer engines which questions your page answers and what the answers are."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I add FAQ schema to WordPress?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You can add FAQ schema in WordPress by using a plugin like Visibly AI, which has a built-in schema wizard, or by adding JSON-LD structured data manually to your post's HTML."
+        "text": "FAQ schema is structured data that lists the questions a page answers and the answer to each."
       }
     }
   ]
@@ -93,10 +74,9 @@ If you prefer to add it without a plugin, you can add the JSON-LD directly to yo
 
 ### How to add it in WordPress
 
-1. Open your post in Gutenberg
-2. Click the three-dot menu (⋮) in the top right → **Code editor**
-3. Scroll to the bottom of your post content
-4. Add a Custom HTML block and paste the JSON-LD script tag:
+1. Open your post in the block editor
+2. Add a **Custom HTML** block at the end of the post
+3. Paste the JSON-LD inside a script tag:
 
 ```html
 <script type="application/ld+json">
@@ -104,38 +84,14 @@ If you prefer to add it without a plugin, you can add the JSON-LD directly to yo
 </script>
 ```
 
-5. Switch back to Visual editor and publish
+4. Publish
 
-This works but requires manual maintenance every time your Q&A content changes. A plugin handles updates automatically.
+This works, but you have to update it by hand whenever the Q&A content changes.
 
-## How many FAQ pairs should you include?
+## When is FAQ schema still worth adding?
 
-Aim for 3–8 question-and-answer pairs per post. Fewer than 3 is not enough to make FAQ schema worthwhile. More than 10 starts to feel like padding and may dilute the signal.
-
-Each question should be something your audience genuinely asks — not a question invented to justify the schema. The best FAQ pairs come directly from your post's question-format headings.
-
-## Does FAQ schema still work after Google's rich results changes?
-
-Google reduced FAQ rich results in late 2023, limiting them mainly to authoritative government and health sites in standard search. However, FAQ schema remains highly valuable for:
-
-- **AI search citation** — ChatGPT, Perplexity, and AI Overviews all use structured data to extract answers
-- **Voice search** — FAQ schema helps voice assistants identify direct answers
-- **Internal use** — even without a rich result, the structured data helps Google understand your content better
-
-The case for FAQ schema is now stronger for AI search than for traditional Google rich results.
-
-## What makes a good FAQ answer for AI citation?
-
-A good FAQ answer for AI citation has three qualities:
-
-**1. It directly answers the question in the first sentence.** Do not build up to the answer — state it immediately. AI engines pull the first complete answer they find.
-
-**2. It is self-contained.** The answer should make sense on its own, without requiring the reader to have seen the rest of the post. AI engines cite individual Q&A pairs out of context.
-
-**3. It is 40–100 words.** Short enough to be cleanly extractable, long enough to be complete. Answers under 20 words are often too thin. Answers over 150 words are harder for AI engines to use cleanly.
+When the page genuinely is a list of questions and answers, such as a support or product FAQ page, and you want the content described accurately for any tool that reads structured data. For a typical blog post, Article schema is the better default, because it can still earn a Google rich result. See [FAQ vs HowTo vs Article schema](/blog/faq-vs-howto-vs-article-schema).
 
 ## Summary
 
-FAQ schema tells search engines and AI answer engines exactly which questions your WordPress content answers and what the answers are. It is one of the highest-leverage structured data types you can add — especially for getting cited by ChatGPT, Perplexity, and Google AI Overviews.
-
-The easiest way to add it in WordPress is with [Visibly AI](https://wordpress.org/plugins/visibly-ai/), which includes a free schema wizard in the Gutenberg sidebar. Add your Q&A pairs, save, and the JSON-LD is written to your post automatically.
+You can add FAQ schema to WordPress in a few minutes with Visibly AI's free schema wizard, or by hand with a Custom HTML block. But Google no longer shows FAQ rich results, and the research finds no effect on AI citations. Put your effort into answering the question clearly and backing it with evidence.

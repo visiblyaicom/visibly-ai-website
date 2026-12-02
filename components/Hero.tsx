@@ -73,16 +73,16 @@ export default function Hero() {
             </div>
             <div className="space-y-2 text-xs">
               {[
-                { label: 'Question-format heading', pass: true, pts: 15 },
-                { label: 'Short answer after question', pass: true, pts: 12 },
-                { label: 'FAQ schema attached', pass: true, pts: 12 },
-                { label: 'Intro paragraph ≤100 words', pass: true, pts: 10 },
-                { label: 'Clean heading hierarchy', pass: true, pts: 10 },
-                { label: 'Word count 300–1500', pass: true, pts: 10 },
-                { label: 'Meta description present', pass: true, pts: 10 },
-                { label: 'Defined terms', pass: true, pts: 9 },
-                { label: 'Table or comparison format', pass: true, pts: 7 },
-                { label: 'Author bio present', pass: true, pts: 5 },
+                { label: 'Title matches the target question', pass: true, pts: 12 },
+                { label: 'Opening paragraph answers it', pass: true, pts: 10 },
+                { label: 'A paragraph answers it directly', pass: true, pts: 18 },
+                { label: 'Statistics (2+ numeric facts)', pass: true, pts: 10 },
+                { label: 'Quote or cited source', pass: true, pts: 10 },
+                { label: 'Defined terms', pass: true, pts: 10 },
+                { label: 'Open to AI search bots', pass: true, pts: 15 },
+                { label: 'Meta description present', pass: true, pts: 5 },
+                { label: 'Clean heading hierarchy', pass: true, pts: 5 },
+                { label: 'Comparison table', pass: true, pts: 5 },
               ].map((s) => (
                 <div key={s.label} className="flex items-center justify-between py-1.5 border-b border-brand-offwhite last:border-0">
                   <span className="flex items-center gap-1.5">

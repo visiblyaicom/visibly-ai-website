@@ -1,93 +1,138 @@
 ---
-title: "10 Signals That Determine If AI Cites Your Content"
-date: "2026-06-05"
-description: "ChatGPT, Perplexity, and Google AI Overviews don't cite randomly. They follow structural signals. Here are the 10 factors that determine whether your content gets cited or ignored."
-readTime: "9 min read"
+title: "What Gets Content Cited by AI: 10 Signals From the 2026 Research"
+date: "2026-12-02"
+description: "ChatGPT, Perplexity and Google's AI answers cite pages that answer the exact question, carry evidence they can quote, and that their search bots can reach. Here are the 10 signals Visibly AI checks and the research behind each one."
+readTime: "10 min read"
 ---
 
-## Why does AI cite some content and not others?
+## What makes AI cite your content? {#what-makes-ai-cite-your-content}
 
-AI engines cite content that directly answers the user's query, signals expertise, and is structured in a way machines can parse. Most content fails on structure — buried answers, vague headings, and no schema markup. These 10 signals are the specific patterns that determine whether AI extracts and cites your content or skips it.
+AI answer engines cite content that answers the exact question asked, carries evidence they can quote, and that their search bots were allowed to fetch. A 2026 University of Toronto study of 468,037 citations across ChatGPT, Gemini and Perplexity found that a paragraph closely matching the query was linked to 15.5% more citations, while FAQ blocks, schema markup and author bios showed no measurable effect once pages on the same site were compared ([Chen and Koudas, 2026](https://arxiv.org/abs/2610.15033)).
 
-## Signal 1: What are question-format headings?
+This post replaces our earlier list of 10 signals. We rebuilt the Visibly AI score around this research in version 1.4.0 and dropped five checks that did not hold up. The full list of what changed is at the end.
 
-**Question-format headings** are H2 and H3 headings phrased as questions rather than topic labels. "What is regenerative travel?" outperforms "Overview of regenerative travel." AI engines are built to answer questions — when your headings mirror question formats, the engine can directly match a user query to your section and extract the answer beneath it.
+## Why being found comes first {#being-found-comes-first}
 
-Go through your top posts. Any heading that reads like a topic ("Benefits of X", "Our approach to Y") should become a question. This is one of the fastest wins in AEO.
+**Retrieval:** the step where an AI engine runs a web search and picks which pages to read before it writes an answer.
 
-## How do you place short direct answers under each heading?
+An engine can only cite a page it retrieved. In the Toronto study, every one of the 22,315 URLs ChatGPT cited came from its own search results. A page in position 1 of those results was cited 43.8% of the time, against 3.5% for positions 11 to 20. Within a site, retrieval explained about ten times more of the difference between pages than anything on the page itself.
 
-Place a complete answer in the first 40–60 words beneath each question heading. AI engines pull the paragraph immediately after a heading. If your first sentence is a wind-up ("Schema markup has become increasingly important in the modern SEO landscape…"), you have wasted the most important real estate on your page.
+So the signals below do two jobs. Signals 1 to 3 help your page match the question an engine searches for. Signal 7 checks that the engine's search bot can reach the page at all.
 
-The answer should be self-contained — someone reading only that paragraph should understand the full answer without needing the rest of the section. Write the direct answer first, then add context and examples below it.
+## The 10 signals {#the-10-signals}
 
-## What is FAQ schema markup?
+### 1. The title matches the question {#title-matches-the-question}
 
-**FAQ schema** is structured data that tells AI engines exactly which questions your page answers and what the answers are, in machine-readable format. It is the highest-leverage AEO signal for most content sites. AI engines can parse FAQ schema directly without reading your full page.
+A title that matches the searcher's query was linked to 14.1% more citations, and it passed all five of the study's robustness tests. The effect was strongest on Gemini.
 
-Add FAQ schema to any post that answers direct questions. For WordPress, Visibly AI's schema wizard generates the JSON-LD automatically from your Q&A pairs and injects it into the page header.
+Decide the one question each post answers, in the words a searcher would type, and put its main words in the title. For "how much does solar cost in Ontario", the title "Solar panel cost in Ontario" matches. "Our thoughts on going green" does not.
 
-## Signal 4: Defined terms
+**Visibly AI checks:** the title contains at least 60% of the key words in your Target question.
 
-Bold key definitions on first use, followed by a plain-English explanation. AI engines identify authoritative sources partly by how clearly a page defines its core concepts. A page that defines **"answer engine optimization"** as "the practice of structuring content so AI answer engines cite it in their responses" signals definitional authority. Glossary-style content — even inline definitions — gets cited heavily.
+### 2. The opening paragraph answers it {#opening-paragraph-answers-it}
 
-Find every piece of jargon in your top posts and define it in one sentence on first use. Bold the term.
+An opening paragraph that matches the query was linked to 5.9% more citations. Readers and engines both see the top of the page first, so lead with the answer, not the wind-up.
 
-**Answer Engine Optimization (AEO):** the practice of structuring content so AI answer engines like ChatGPT and Perplexity cite it in their responses. **FAQ Schema:** structured data in JSON-LD format that explicitly declares the questions and answers on a page, allowing AI engines to parse them without reading the full content. **Article Schema:** structured data that declares a page's headline, author, and publication date to signal freshness and human authorship to AI engines. **Question-Format Heading:** an H2 or H3 heading phrased as a question rather than a topic label, enabling AI engines to match user queries directly to page sections.
+**Visibly AI checks:** the first paragraph contains at least half of the question's key words.
 
-## Signal 5: Article schema with author and date
+### 3. One paragraph answers it directly {#one-paragraph-answers-it-directly}
 
-**Article schema** is structured data that declares the headline, author name, and publication date of your page. It signals two things AI engines care about: freshness and human authorship. A page with no declared publication date looks stale. A page with an author name signals a real expert wrote it — not a content farm. For health, finance, or advice content, this matters even more.
+This is the strongest page-level signal in the research: a paragraph that closely matches the query was linked to 15.5% more citations across all three engines. Engines lift a passage, so give them one that stands on its own.
 
-Make sure every post has Article schema with `datePublished`, `dateModified`, `author.name`, and `headline` filled in. Refresh `dateModified` when you make meaningful content updates.
+Write one self-contained paragraph that answers the question completely, using its key words. Someone who reads only that paragraph should get the full answer.
 
-## Signal 6: Word count above 300 words
+**Visibly AI checks:** at least one paragraph of 20 to 150 words contains 70% of the question's key words.
 
-Pages with fewer than 300 words are rarely cited by AI engines. Thin content signals that a topic is not covered thoroughly enough to be a trustworthy source. The sweet spot for most AEO-targeted content is 800–1,500 words: thorough enough to be authoritative, focused enough to be extractable. Very long pages (5,000+) can bury the answer AI engines are looking for.
+### 4. Statistics {#statistics}
 
-Audit posts under 800 words. Either expand them with additional Q&A sections and definitions, or consolidate two thin posts on the same topic into one.
+In the original GEO experiments, adding statistics and adding quotations were the two strongest tactics, lifting a page's visibility in AI answers by roughly 30 to 40% ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)). Numbers are easy for an engine to lift and attribute.
 
-## Signal 7: Meta description accuracy
+Add specific figures with their source: a percentage, a price, a measured result. Only use numbers you can back up. An invented statistic is worse than none.
 
-A **meta description** that accurately summarizes the page content in one or two complete sentences performs better than a click-bait hook. Google uses meta descriptions as a click signal. AI engines use them as a summary signal — a quick way to assess whether the page covers what they need before parsing the full content.
+**Visibly AI checks:** at least two numeric facts, such as percentages, prices, multipliers or ratios. Years and list numbers do not count.
 
-Rewrite any meta description written to drive clicks rather than to describe the page. Think abstract, not headline. "This post explains the 8 structural signals AI engines use to evaluate content for citation" outperforms "Discover our amazing tips for ranking in AI search."
+### 5. Quotes and cited sources {#quotes-and-cited-sources}
 
-## Signal 8: Clean heading hierarchy
+Quotations were the single strongest tactic in the GEO experiments, and citing sources also helped. Both give an engine something attributable to repeat.
 
-A consistent H1 → H2 → H3 structure with no skipped levels tells AI engines how your content is organized — which questions are primary, which are sub-questions, and how sections relate. Inconsistent structure (H2 followed by H4, multiple H1s, bold text used instead of heading tags) breaks the document outline AI engines use to navigate content.
+Quote an expert, or link to the source of a claim inside the paragraph that makes it.
 
-Run your top posts through a browser extension that visualizes heading levels. Fix skipped levels and any sections using bold text in place of proper heading tags.
+**Visibly AI checks:** a blockquote, an attributed quote ("according to", "she said"), or a link to another site inside a paragraph.
 
-## Signal 9: Table or comparison format
+### 6. Defined terms {#defined-terms}
 
-AI engines can extract structured comparisons directly from tables without parsing prose. A well-formatted table — comparing options, listing attributes, or summarising a framework — is one of the most citable content formats. It gives AI a clean, structured answer to queries like "what is the difference between X and Y" or "which option is best for Z."
+**Defined term:** a key word in bold, followed by a colon and a one-sentence plain-English definition, like the definition of retrieval above.
 
-Add a summary table to any post that compares options, lists features, or summarises key points. Even a simple two-column table at the end of a post meaningfully improves citability for comparison queries.
+A 2026 study of 21,143 AI citations found definitions among the content types most associated with how much an AI answer drew on a page ([Zhang et al., 2026](https://arxiv.org/abs/2604.25707)). Define the jargon in your post the first time you use it.
 
-## Signal 10: Author bio
+**Visibly AI checks:** a bold term followed by a colon.
 
-An author bio on your WordPress user profile signals E-E-A-T — that a real person with relevant experience and expertise wrote this content. AI engines are increasingly cautious about citing content with no declared authorship. A visible author with a biographical description signals human expertise and reduces the chance your content is filtered out as low-authority.
+### 7. AI search bots can reach the page {#open-to-ai-search-bots}
 
-Go to Users → Profile in WordPress and fill in the Biographical Info field. Even two or three sentences about your background and expertise is enough. Include your relevant credentials, years of experience, or the specific topic you cover.
+This is the one lever every engine publishes. If the search bot cannot fetch your page, nothing else on this list matters.
 
-## How do you know which signals your posts are failing?
+| Engine | Bot that decides search inclusion | Training control (separate) |
+|--------|-----------------------------------|-------------------------|
+| ChatGPT | OAI-SearchBot | GPTBot |
+| Perplexity | PerplexityBot | none |
+| Claude | Claude-SearchBot | ClaudeBot |
+| Google | Googlebot | Google-Extended (a robots.txt token, not a crawler) |
 
-Checking all 10 signals manually across a large post library is tedious. For WordPress sites, [Visibly AI](https://wordpress.org/plugins/visibly-ai/) scores each post on all 10 signals directly in the Gutenberg sidebar as you write — and shows you a per-signal breakdown of what's passing and what needs fixing. Install it free, no API key required.
+Blocking a training bot does not remove you from that engine's answers. Blocking the search bot does. Sources: [OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/guides/bots), [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler).
 
-## Summary
+**Visibly AI checks:** robots.txt does not block those four search bots from the post, Settings → Reading → "Discourage search engines" is off, and the post is not set to noindex in Yoast or Rank Math. It cannot see firewall or CDN rules, so if a host or Cloudflare setting blocks bots, the check can still pass.
 
-| Signal | What it does | Impact |
-|--------|-------------|--------|
-| Question-format headings | Lets AI match user queries to your sections | High |
-| Short direct answers | Gives AI an extractable answer under each heading | High |
-| FAQ schema | Declares Q&A pairs in machine-readable format | High |
-| Defined terms | Signals definitional authority on your topic | Medium |
-| Article schema | Declares author, headline, and publication date | Medium |
-| Word count 300+ | Signals depth and trustworthiness | Medium |
-| Meta description | Gives AI a summary signal before parsing the page | Medium |
-| Heading hierarchy | Helps AI parse document structure and relationships | Medium |
-| Table or comparison format | Gives AI extractable structured data | Medium |
-| Author bio | Signals E-E-A-T — real human expertise | Medium |
+### 8. Meta description {#meta-description}
 
-Most content fails on 3–4 of these. Fixing the top two or three on your highest-traffic posts is the fastest way to increase AI citation rate.
+There is no evidence that a meta description affects AI citation. Google still uses it for the snippet under your link, so it is worth a minute per post, and it carries a small weight in the score.
+
+**Visibly AI checks:** a meta description is set in Visibly AI, Yoast, Rank Math or All in One SEO.
+
+### 9. Clean heading hierarchy {#heading-hierarchy}
+
+Headings showed no measured effect on citations. Google's own guidance on its AI features still asks for headings that give the page a clear structure ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)), so this is cheap hygiene with a small weight.
+
+**Visibly AI checks:** no skipped levels, such as an H2 followed by an H4.
+
+### 10. Comparison tables {#comparison-tables}
+
+The evidence is mixed. Tables showed no effect within sites in the Toronto study, while comparisons were among the content types associated with more influence in the Zhang study. If a post compares options, put the comparison in a table, like the one in signal 7.
+
+**Visibly AI checks:** the post contains a table.
+
+## What we removed, and why {#what-we-removed}
+
+| Old signal | Why it went |
+|------------|-------------|
+| Question-format headings | No evidence they help. Q&A-format pages were slightly less influential in the Zhang study. Matching the question (signals 1 to 3) is what counts |
+| FAQ or HowTo schema | No effect within sites. Google stopped showing FAQ rich results on May 7, 2026, and says its AI features need no special schema |
+| Word count | No effect. Google says there is no ideal page length |
+| Intro of 100 words or fewer | Replaced by signal 2. Matching the question matters, the length cap does not |
+| Author bio | No effect within sites |
+
+Visibly AI still builds FAQ, HowTo and Article schema. Article schema can earn Google rich results. It just no longer earns points.
+
+**What about llms.txt?** None of OpenAI, Perplexity or Anthropic says its crawlers use it, and Google says Search does not. Visibly AI still generates the file because it costs nothing, but we no longer claim it helps.
+
+## How sure is this? {#how-sure-is-this}
+
+These studies measure what cited pages have in common, not proof that one change causes a citation. The Toronto study used the engines' developer APIs in two markets, US home internet and construction software, not the consumer apps. None of the studies covers Claude. And citations move fast: after ten weeks, only 14% of the pages ChatGPT cited at the start were still cited. Treat the score as a checklist of the best current evidence, and expect it to change as the research does.
+
+## How do you check your posts? {#check-your-posts}
+
+[Visibly AI](https://wordpress.org/plugins/visibly-ai/) scores every post on these 10 signals in the WordPress editor, free. Set a Target question in the Visibly AI panel and save: the score shows which signals pass and how to fix the rest.
+
+## Summary {#summary}
+
+| Signal | Points | Evidence |
+|--------|--------|----------|
+| Title matches the question | 12 | Strong |
+| Opening paragraph answers it | 10 | Moderate |
+| One paragraph answers it directly | 18 | Strong |
+| Statistics | 10 | Strong (experimental) |
+| Quotes and cited sources | 10 | Strong (experimental) |
+| Defined terms | 10 | Moderate |
+| AI search bots can reach the page | 15 | Published by every engine |
+| Meta description | 5 | Google snippets only |
+| Clean heading hierarchy | 5 | Hygiene |
+| Comparison tables | 5 | Mixed |

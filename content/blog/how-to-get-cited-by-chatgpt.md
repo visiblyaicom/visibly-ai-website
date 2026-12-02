@@ -1,100 +1,80 @@
 ---
 title: "How to Get Your Content Cited by ChatGPT and Perplexity"
 date: "2026-06-21"
-description: "Getting cited by ChatGPT and Perplexity is not random. AI engines follow specific structural signals when choosing which content to extract and cite. Here's exactly what to do."
+description: "To get cited by ChatGPT and Perplexity, let their search bots in, show up in the searches they run, answer the exact question in one clear paragraph, and back it with numbers and sources. Here's what the 2026 research says to do."
 readTime: "8 min read"
 ---
 
-## Why does AI cite some content and not others?
+## How do you get cited by ChatGPT and Perplexity?
 
-AI answer engines like ChatGPT, Perplexity, and Google AI Overviews don't pull answers randomly. They look for content that is structured in a specific way — direct, extractable, and clearly organized around questions. Content that passes these structural checks gets cited. Content that doesn't gets skipped, even if it ranks well on Google.
-
-The good news: these signals are learnable and fixable. Most WordPress sites fail on a handful of the same issues. Fix them, and your content becomes significantly more visible in AI answers.
+To get cited by ChatGPT and Perplexity, make sure their search bots can reach your page, write the page around one specific question, answer it in a single clear paragraph, and back the answer with statistics and sources. A 2026 study of 468,037 AI citations found that a paragraph closely matching the query was linked to 15.5% more citations, more than any other page feature it measured ([Chen and Koudas, 2026](https://arxiv.org/abs/2610.15033)).
 
 ## How is getting cited by ChatGPT different from ranking on Google?
 
-**Google ranking** rewards backlinks, keyword density, domain authority, and technical SEO. A page with strong backlinks and good on-page SEO will rank well even if it is hard to read.
+Less than most AEO advice suggests. Both start with search: ChatGPT and Perplexity run a web search, read the top results, and cite from those. In the same study, every page ChatGPT cited had appeared in its own search results, and a page in position 1 was cited 43.8% of the time against 3.5% for positions 11 to 20.
 
-**AI citation** rewards content structure. ChatGPT and Perplexity are extracting answers, not ranking pages. They look for content where the answer to a question is clearly stated, immediately accessible, and machine-readable. A page can rank #1 on Google and be completely invisible in AI answers if the structure is wrong.
+Google says the same about its own AI features: optimizing for them "is still SEO" ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). The difference is what happens after a page is found. An AI engine lifts a passage, so the page needs a passage worth lifting.
 
-This means you need to optimize for both — but the work is different.
+## What do ChatGPT and Perplexity look for?
 
-## What signals determine if AI cites your content?
+These are the signals with the best evidence behind them. The [full guide to all 10 signals](/blog/10-signals-ai-citation) has the points and sources for each.
 
-Based on how AI engines retrieve and extract content, these are the signals that matter most. For the full breakdown with point values and scoring, see the [complete guide to all 10 AEO signals](/blog/10-signals-ai-citation).
+### Let their search bots in
 
-### Question-format headings
+**OAI-SearchBot** is the bot that decides whether a page can appear in ChatGPT's answers. **PerplexityBot** does the same for Perplexity. Both companies say robots.txt is how you allow or block them ([OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/guides/bots)). Blocking GPTBot, OpenAI's training bot, does not remove you from ChatGPT search. Blocking OAI-SearchBot does.
 
-AI engines answer questions. They look for content organized the same way. An H2 that reads "What is FAQ schema?" is far more likely to be cited than one that reads "FAQ Schema Overview."
+Check your robots.txt, and check your host or Cloudflare settings too, since firewall rules can block bots that robots.txt allows.
 
-Go through your post and rewrite every declarative heading as a question. This single change often has the biggest impact on AI citation.
+### Match the question in your title and first paragraph
 
-### A short, direct answer in the first sentence
+Pick the one question your post answers, in the words someone would type. Put its main words in the title and answer it in the first paragraph. A title that matches the query was linked to 14.1% more citations, and a matching first paragraph to 5.9% more.
 
-Under each question heading, put a complete answer in the first 40–100 words. AI engines pull this paragraph directly. They don't read your entire post — they scan for the paragraph that most directly answers the question.
+### Write one paragraph that answers it completely
 
-The structure should be: heading asks the question → first sentence answers it completely → rest of the paragraph adds context.
+Engines lift a passage, not a page. Write one self-contained paragraph of 20 to 150 words that answers the question fully. Someone who reads only that paragraph should get the whole answer.
 
-If your answer is buried three paragraphs in, AI engines will skip your content and pull from a competitor whose answer is in the first sentence.
+### Add statistics, quotes and sources
 
-### FAQ schema markup
+In the original GEO experiments, adding statistics and adding quotations were the two strongest tactics, lifting visibility in AI answers by roughly 30 to 40% ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)). Use real numbers with their source, quote people who know the subject, and link to where each claim comes from.
 
-**FAQ schema** is structured data you add to your page that explicitly tells AI engines which questions your content answers and what the answers are. It is the single most reliable signal for AI citation because it removes all ambiguity — instead of inferring your Q&A structure, the AI can read it directly.
+### Define your terms
 
-Adding FAQ schema to any post that has a question-and-answer structure is one of the highest-leverage changes you can make. In WordPress, you can add it manually or use the schema wizard in [Visibly AI](https://wordpress.org/plugins/visibly-ai/) to generate it without touching code.
+**Defined term:** a key word in bold, followed by a colon and a one-sentence definition. Definitions are among the content types most associated with how much an AI answer draws on a page ([Zhang et al., 2026](https://arxiv.org/abs/2604.25707)).
 
-### Defined terms with bolded definitions
+## What doesn't help?
 
-AI engines are heavily trained on reference content — encyclopedias, documentation, glossaries. Content that defines terms in the same format ("**Term**: definition") is a pattern AI engines are built to extract.
+Several common AEO tips showed no measurable effect in the 2026 research:
 
-Bold your key terms and define them early in the article. If you use jargon without defining it, you are invisible to users asking "what is X?" — which is one of the most common AI query types.
-
-### A clear heading hierarchy
-
-A clean H1 → H2 → H3 structure tells AI engines which questions are primary and which are sub-questions. Skipped heading levels, inconsistent structure, or multiple H1s all make it harder for AI to parse your document correctly.
-
-Check your heading structure before publishing every post.
+- **FAQ schema.** No effect within sites, and Google stopped showing FAQ rich results on May 7, 2026.
+- **Question-format headings.** Q&A-format pages were slightly less influential, not more. Matching the question in your title and answer is what counts.
+- **Word count.** No effect. Google says there is no ideal page length.
+- **llms.txt.** Neither OpenAI nor Perplexity says it reads the file.
 
 ## How do you check if your content is already being cited?
 
-The direct way is to ask. Open ChatGPT or Perplexity and ask about the topic your post covers. See if your content or site is mentioned. Do this for your 10–20 most important posts.
+Ask. Open ChatGPT and Perplexity and ask the questions your top posts answer, in the words a customer would use. Note whether your site is cited. Do this for your 10 to 20 most important posts and repeat monthly, because citations change fast: after ten weeks, only 14% of the pages ChatGPT cited at the start of the Toronto study were still being cited.
 
-If you are not appearing, that is your baseline. Optimize the posts using the signals above and recheck in 4–6 weeks — AI engines re-crawl content regularly.
-
-You can also monitor indirectly: track branded search in Google Search Console (are people searching your site name after AI interactions?), watch for referral traffic from Perplexity (which does send clicks), and look for unexplained direct traffic spikes.
+You can also watch referral traffic from chatgpt.com and perplexity.ai in your analytics.
 
 ## How do you optimize existing WordPress posts for AI citation?
 
-Start with your highest-traffic posts — they already have authority and are more likely to be crawled by AI systems. For each post:
+Start with your highest-traffic posts. For each one:
 
-1. **Rewrite headings as questions** — convert every H2 and H3 to a question format
-2. **Add a direct answer after each heading** — first sentence, 40–100 words, complete answer
-3. **Add FAQ schema** — use the Schema Markup panel in Visibly AI or add JSON-LD manually
-4. **Bold and define key terms** — identify the 3–5 most important concepts and define them explicitly
-5. **Check heading hierarchy** — no skipped levels, one H1 per page
-
-For new posts, write with this structure from the start. It takes an extra 15 minutes and the content reads better for humans too — not just AI engines.
-
-## Does word count affect AI citation?
-
-Yes. Thin content — posts under 300–400 words — rarely gets cited because AI engines treat it as insufficiently thorough. Longer posts (800+ words) that cover a topic with depth signal authority.
-
-That said, length is not the goal. A well-structured 800-word post will outperform a disorganized 3,000-word post for AI citation every time. Structure first, depth second.
+1. **Check bot access.** Make sure robots.txt does not block OAI-SearchBot, PerplexityBot, Claude-SearchBot or Googlebot.
+2. **Set the question.** Write down the one question the post answers.
+3. **Match it.** Put the question's main words in the title and answer it in the first paragraph.
+4. **Write the answer paragraph.** One self-contained paragraph that answers it fully.
+5. **Add evidence.** At least two statistics with sources, and a quote or a cited source.
+6. **Define your terms.** Bold the key term, then a colon and a one-line definition.
 
 ## Do backlinks affect AI citation?
 
-Traditional backlinks matter less for AI citation than for Google rankings. AI engines are more focused on the content itself than on who links to it. A well-structured post on a low-authority site can get cited by ChatGPT if its content is extractable and directly answers the query.
-
-This is one of the biggest opportunities for newer sites and smaller publishers: you don't need years of link-building to be visible in AI answers. You need structure.
+Probably somewhat. In the Toronto study, pages with more referring websites were cited more, mostly on Gemini (Google), but the links were measured after the citations, so the study could not say which caused which. Backlinks also help you rank in the searches AI engines run, which matters more.
 
 ## How long does it take to start getting cited by ChatGPT?
 
-There is no fixed timeline. AI engines re-crawl and update their indexes regularly, but it is not as predictable as Google's indexing. In practice, most content that is properly optimized starts appearing in AI citations within 4–8 weeks of changes being made.
-
-Newly published content can appear faster if your site is already in an AI engine's index. Older content that you are updating may take longer to be re-evaluated.
+There is no fixed timeline. Changes to robots.txt take effect for ChatGPT search in about 24 hours, according to OpenAI. Changes to the content itself depend on when the page is next crawled and whether it ranks in the searches the engine runs.
 
 ## Summary
 
-Getting cited by ChatGPT and Perplexity comes down to content structure, not luck. The changes that matter most are: question-format headings, short direct answers in the first sentence under each heading, FAQ schema markup, bolded defined terms, and a clean heading hierarchy.
-
-Most WordPress sites are missing at least three of these signals. You can check all of them automatically with [Visibly AI](https://wordpress.org/plugins/visibly-ai/) — a free plugin that scores your posts on 10 AEO signals live in the Gutenberg editor and tells you exactly what to fix.
+To get cited by ChatGPT and Perplexity: let their search bots in, match the question in your title and first paragraph, write one paragraph that answers it completely, and back it with statistics, quotes and sources. You can check all of this automatically with [Visibly AI](https://wordpress.org/plugins/visibly-ai/), a free plugin that scores your posts on these signals in the WordPress editor and tells you what to fix.

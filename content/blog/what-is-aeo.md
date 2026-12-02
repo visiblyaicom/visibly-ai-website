@@ -1,84 +1,62 @@
 ---
 title: "What is AEO? Answer Engine Optimization for WordPress Bloggers"
 date: "2026-06-01"
-description: "AEO (Answer Engine Optimization) is the practice of structuring your content so AI answer engines like ChatGPT, Perplexity, and Google AI Overviews cite it in their responses. Here's how it works."
-readTime: "7 min read"
+description: "AEO (Answer Engine Optimization) is the practice of making your content easy for AI answer engines like ChatGPT, Perplexity, and Google AI Overviews to find and cite. Here's what it involves and what the research says works."
+readTime: "6 min read"
 ---
 
 ## What is answer engine optimization (AEO)?
 
-**Answer engine optimization (AEO)** is the practice of structuring your content so AI-powered answer engines — ChatGPT, Perplexity, Google AI Overviews, and similar tools — cite it when responding to user questions. Unlike traditional SEO, which optimizes for search engine rankings, AEO optimizes for AI citation.
+**Answer engine optimization (AEO):** the practice of making your content easy for AI answer engines, such as ChatGPT, Perplexity and Google AI Overviews, to find and cite when they answer a question. It means letting their search bots reach your pages, matching the questions people ask, and writing answers backed by evidence an engine can quote.
 
-The distinction matters because AI engines don't return a list of links. They return an answer — and they pull that answer from content that is structured in a specific way.
+AI engines don't return a list of links. They return an answer with a few sources, and they pick those sources from the pages their search turns up.
 
 ## How is AEO different from SEO?
 
-AEO and SEO are complementary, not competing. SEO helps your content rank on Google. AEO helps your content get cited by AI engines. You need both.
+AEO builds on SEO rather than replacing it. AI engines run a web search before they answer, so a page has to rank in that search to be considered. A 2026 study of 468,037 AI citations found that every page ChatGPT cited had appeared in its own search results ([Chen and Koudas, 2026](https://arxiv.org/abs/2610.15033)). Google says that from its point of view, optimizing for its AI features "is still SEO" ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
 
-Traditional SEO focuses on backlinks, keyword density, and domain authority. AEO focuses on content structure: how clearly and directly your content answers a specific question, and whether that answer can be extracted by a machine without reading your entire page.
-
-A page can rank #1 on Google and be completely invisible in ChatGPT answers. The signals that determine AI citation are different from the signals that determine search ranking.
+The part AEO adds is the answer itself. Once a page is found, the engine lifts a passage from it. A page with one clear, evidence-backed answer to the question gets lifted more often.
 
 ## Why does AEO matter for WordPress bloggers?
 
-AI search is becoming the primary discovery surface for a growing share of internet users. ChatGPT now handles over 1 billion queries per week. Perplexity is growing rapidly. Google AI Overviews appear at the top of results for millions of searches daily.
+AI answers now sit above or in place of the usual list of links for many searches. When an engine answers a question directly, the sources it cites get the visibility and the clicks. If your posts aren't among them, readers who ask an AI tool may never see your site.
 
-If your content is not structured for AI citation, you are invisible in that growing layer of search. Traffic from traditional Google results is declining for many content sites. AEO is how you offset that loss.
+## What are the signals that determine AI citation?
 
-## What are the 8 signals that determine AI citation?
+The 2026 research points to three groups:
 
-Based on research across hundreds of content sites, these are the structural signals that most strongly correlate with AI citation:
+### Can the engine reach your page?
 
-### 1. Question-format headings
+Each engine has a search bot: OAI-SearchBot for ChatGPT, PerplexityBot for Perplexity, Claude-SearchBot for Claude, and Googlebot for Google. If robots.txt or a noindex tag blocks them, nothing else matters.
 
-Use H2s phrased as questions — "What is X?" rather than "Overview of X." AI engines are designed to answer questions, so they look for content organized the same way. If your headings are not questions, AI engines have to infer what question your section answers.
+### Does the page answer the exact question?
 
-### 2. Short direct answers (40–60 words)
+A title that matches the searcher's query was linked to 14.1% more citations, and a paragraph that closely answers it to 15.5% more. Pick one question per post, use its words in the title, and answer it in one self-contained paragraph.
 
-Place a direct, complete answer in the first sentence under each question heading. AI engines pull this paragraph directly. The answer should be 40–60 words — long enough to be complete, short enough to be extractable. Do not bury your answer in the middle of a long paragraph.
+### Does the answer carry evidence?
 
-### 3. FAQ schema markup
+In the original GEO experiments, adding statistics and adding quotations lifted visibility in AI answers by roughly 30 to 40% ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)). Definitions, cited sources and comparisons also help.
 
-**FAQ schema** is structured data that tells AI engines exactly which questions your page answers and what the answers are. AI engines can parse it directly without reading the full page. It is one of the highest-leverage AEO signals you can add.
+The [full guide to all 10 signals](/blog/10-signals-ai-citation) covers each one, with the evidence and how Visibly AI checks it.
 
-### 4. Defined terms
+## What doesn't matter as much as people say?
 
-Bold key definitions early in the article. Glossary-style content — where you define a term and explain it clearly — gets cited heavily by AI engines. If your content uses jargon without defining it, AI engines are less likely to trust it as an authoritative source.
-
-### 5. Article schema
-
-**Article schema** includes `datePublished`, `author`, and `headline` in your page's structured data. It signals freshness and authority to AI engines. A page with no publication date looks stale. A page with an author signals that a real person with expertise wrote it.
-
-### 6. Word count 800+
-
-Thin content — pages under 800 words — rarely gets cited by AI engines. This is not about padding; it is about depth. A short page usually signals that a topic is not covered thoroughly enough to be a trustworthy source.
-
-### 7. Meta description
-
-Meta descriptions are used by some AI engines as a content summary signal. Write yours as a complete, accurate sentence — not a click-bait hook. AI engines are not trying to get someone to click; they are evaluating whether your page summarizes the topic accurately.
-
-### 8. Heading hierarchy
-
-A clear H1 → H2 → H3 structure helps AI engines parse the document and understand which questions are primary and which are sub-questions. Inconsistent heading structure makes it harder for AI to extract the right answer.
+FAQ schema, question-format headings, word count, author bios and llms.txt all showed no measurable effect in the 2026 research, or are not used by the engines. Google stopped showing FAQ rich results on May 7, 2026, and says its AI features need no special markup.
 
 ## How do you know if your content is AEO-optimized?
 
-The fastest way is to run your existing posts through an AEO scorer. For WordPress sites, Visibly AI scores each post on all 8 signals in the Gutenberg sidebar as you write — similar to how Yoast shows you an SEO score, but for AI citation signals.
+Run your posts through an AEO scorer. For WordPress, Visibly AI scores each post on the 10 signals in the editor as you write, the way Yoast shows an SEO score. Set the question the post answers and the score shows what passes and what to fix.
 
 You can install it free from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/). No API key required.
 
 ## Can you do AEO and SEO at the same time?
 
-Yes — and you should. The structural changes that improve AEO (question-format headings, direct answers, FAQ schema) also improve how clearly your content communicates its topic to Google. AEO is not a replacement for SEO; it is an additional optimization layer that addresses the AI search layer specifically.
-
-Think of Yoast or Rank Math for traditional SEO, and Visibly AI for the AEO layer on top.
+Yes, and most of the work overlaps. Ranking in search gets your page considered by AI engines. A clear answer with evidence gets it cited. Use Yoast or Rank Math for the SEO basics and Visibly AI for the AI citation layer on top.
 
 ## What is the difference between AEO and GEO?
 
-**Generative Engine Optimization (GEO)** is a broader term that covers optimizing content for any generative AI system. AEO is a subset of GEO focused specifically on answer engines — tools that respond to direct questions with cited sources. In practice, the two terms are often used interchangeably.
+**Generative engine optimization (GEO):** a broader term for optimizing content for any generative AI system. AEO focuses on answer engines that respond to questions with cited sources. In practice, the two terms are often used interchangeably.
 
 ## Summary
 
-AEO is the practice of structuring your WordPress content so AI answer engines can extract and cite it directly. The 8 core signals are: question-format headings, short direct answers, FAQ schema, defined terms, Article schema, 800+ words, meta description accuracy, and clear heading hierarchy.
-
-As AI search grows, content that is not structured for AI citation will become increasingly invisible. AEO is how you stay visible in the new search landscape.
+AEO is the practice of making your content easy for AI answer engines to find and cite. Let their search bots in, answer the exact question in one clear paragraph, and back it with statistics, quotes and sources. Rank in search first, because AI engines cite from what their search finds.

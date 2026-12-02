@@ -6,7 +6,7 @@ export default function CTABanner() {
           Start optimizing for AI search today
         </h2>
         <p className="text-lg text-[#6b7a94] mb-10 max-w-xl mx-auto">
-          The free plugin takes 60 seconds to install. Your llms.txt is live the moment you activate it.
+          The free plugin takes 60 seconds to install. Open any post and see whether AI engines can reach it and cite it.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a

@@ -1,91 +1,76 @@
 ---
 title: "AEO Plugin for WordPress: How to Optimize Your Content for AI Search"
 date: "2026-06-21"
-description: "An AEO plugin for WordPress helps your content get cited by ChatGPT, Perplexity, and Google AI Overviews. Here's what to look for and how to use one effectively."
-readTime: "7 min read"
+description: "An AEO plugin for WordPress checks whether your posts can be found and cited by ChatGPT, Perplexity, and Google AI Overviews. Here's what a good one should check, based on the 2026 research, and how to use it."
+readTime: "6 min read"
 ---
 
 ## What is an AEO plugin for WordPress?
 
-An **AEO plugin for WordPress** is a tool that helps you optimize your content for AI answer engines — systems like ChatGPT, Perplexity, and Google AI Overviews that pull answers directly from web content rather than returning a list of links.
+**AEO plugin:** a WordPress plugin that checks whether your posts are likely to be found and cited by AI answer engines such as ChatGPT, Perplexity and Google AI Overviews, and tells you what to fix.
 
-Traditional SEO plugins (Yoast, Rank Math) optimize for Google rankings. An AEO plugin optimizes for AI citation: whether your content gets pulled as the answer when someone asks an AI engine a question related to your topic.
+SEO plugins such as Yoast and Rank Math help you rank in Google's results. An AEO plugin looks at the next step: once an AI engine finds your post, is there a clear, evidence-backed answer it can lift and cite?
 
-## Why do WordPress sites need a separate AEO plugin?
+## Why do WordPress sites need an AEO plugin?
 
-SEO plugins were built for a world where the goal was to rank on Google's search results page. The signals that matter for that — backlinks, keyword density, meta tags — are different from the signals that matter for AI citation.
+AI engines cite from the pages their search turns up, so SEO still comes first. A 2026 study of 468,037 AI citations found that every page ChatGPT cited had appeared in its own search results ([Chen and Koudas, 2026](https://arxiv.org/abs/2610.15033)).
 
-AI engines don't rank pages. They extract answers. They look for content that is structured in a specific way: question-format headings, short direct answers, FAQ schema, defined terms, clear document hierarchy. Standard SEO plugins don't score or guide you on these signals.
+What SEO plugins don't check is whether AI search bots can reach the page, and whether the post answers one specific question with evidence an engine can quote. Those are the gaps an AEO plugin fills.
 
-An AEO plugin fills that gap. It tells you whether your content is structured in a way that AI engines can actually use — and what to fix when it isn't.
+## What should an AEO plugin check?
 
-## What signals does an AEO plugin check?
+A good AEO plugin checks the signals with research behind them, not formatting habits. The 2026 evidence points to three groups.
 
-A good AEO plugin checks the structural elements that determine whether AI engines can extract and cite your content. The core signals are:
+### Whether AI search bots can reach the post
 
-### Question-format headings
+OAI-SearchBot (ChatGPT), PerplexityBot, Claude-SearchBot and Googlebot each decide whether a page can appear in their engine's answers. A plugin should check robots.txt, the "Discourage search engines" setting and noindex flags for all four.
 
-AI engines answer questions. They look for content organized the same way — H2s and H3s phrased as questions ("What is X?" rather than "Overview of X"). Content with declarative headings forces AI engines to guess what question the section answers.
+### Whether the post answers one specific question
 
-### Short direct answers
+A title that matches the searcher's query was linked to 14.1% more citations, and a paragraph that closely answers it to 15.5% more. The plugin should know the question each post answers and check the title, the opening paragraph and the body against it.
 
-The first sentence under each question heading should answer the question directly in 40–100 words. AI engines pull this paragraph as the answer. Burying the answer inside a long paragraph makes the content harder to extract.
+### Whether the answer carries evidence
 
-### FAQ schema markup
+Statistics, quotations, cited sources and clear definitions are what engines lift and attribute. In the original GEO experiments, adding statistics and quotations lifted visibility in AI answers by roughly 30 to 40% ([Aggarwal et al., KDD 2024](https://arxiv.org/abs/2311.09735)).
 
-**FAQ schema** is structured data that lists your questions and answers in a machine-readable format. AI engines can parse it directly without reading the full page. It is one of the highest-leverage signals for AI citation.
+See the [full guide to all 10 signals](/blog/10-signals-ai-citation) for the evidence behind each.
 
-### Defined terms
+### What it should not reward
 
-Bolded definitions early in the article — "**AEO** is the practice of…" — signal authority and get cited heavily. Glossary-style content is a format AI engines are specifically designed to extract.
-
-### Article schema, meta description, heading hierarchy, word count
-
-Supporting signals that collectively tell AI engines your content is fresh, authoritative, and well-structured. See the [full breakdown of all 10 AEO signals](/blog/10-signals-ai-citation) for details.
+FAQ schema, question-format headings, word count and author bios showed no measurable effect in the 2026 research. Google stopped showing FAQ rich results on May 7, 2026. A plugin that scores you on these is grading habits, not citations.
 
 ## How does an AEO plugin work in WordPress?
 
-The best AEO plugins integrate directly into the Gutenberg editor so you can see your score as you write — similar to how Yoast shows an SEO score in the sidebar.
+It sits in the editor sidebar, the way Yoast shows an SEO score. You set the question the post answers, save, and see which signals pass and how to fix the ones that don't. Some plugins also offer AI suggestions that read your post and propose specific fixes.
 
-When you open a post, the plugin scores your content on each AEO signal and shows you which ones you're passing and failing. You can edit your content and watch the score update in real time, fixing issues before you publish.
-
-Some AEO plugins also offer AI-powered suggestions — where an AI reads your post and tells you specifically what to rewrite to improve each failing signal, with copy-pasteable fixes ready to drop in.
-
-## What is the best AEO plugin for WordPress?
-
-**Visibly AI** is built specifically for AEO — it is the only WordPress plugin designed from the ground up for AI citation optimization rather than traditional SEO.
+## What does Visibly AI do?
 
 **Free features:**
-- Visibility scorer — 10 AEO signals scored live in Gutenberg
-- Schema markup wizard — FAQ, HowTo, and Article schema
-- [llms.txt auto-generator](/blog/what-is-llms-txt) — tells AI crawlers what your site is about
+- Visibility score: 10 signals from the 2026 research, scored in the editor against your Target question
+- AI search bot check: robots.txt, search visibility and noindex for ChatGPT, Perplexity, Claude and Google
 - Meta description editor
+- Schema markup wizard for FAQ, HowTo and Article schema (Article schema can earn Google rich results)
+- [llms.txt generator](/blog/what-is-llms-txt), a proposed standard that no major engine has said it reads
 
 **Pro features ($19/month):**
-- AI Content Optimizer — Claude analyzes your post and returns specific, copy-pasteable fixes for each failing signal
-- Google Search Console integration — per-post query data, near-page-1 opportunities, low-CTR flags
-- AI + GSC combined analysis — suggestions tailored to your exact search queries
+- AI Content Optimizer: Claude reads your post and returns specific, copy-pasteable fixes for each failing signal
+- Google Search Console integration: the queries each post appears for, near-page-1 opportunities and low-CTR flags
+- AI + GSC combined analysis: suggestions tailored to the queries your post already gets
 
-You can install it free from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/). It works alongside Yoast and Rank Math — add it on top of your existing SEO plugin rather than replacing it.
+You can install it free from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/). It works alongside Yoast and Rank Math.
 
 ## Does an AEO plugin replace an SEO plugin?
 
-No. AEO and SEO plugins serve different purposes and you should use both.
+No. Use both.
 
-**SEO plugin (Yoast, Rank Math):** optimizes for Google rankings — keyword targeting, sitemap generation, meta tag management, technical SEO.
+**SEO plugin (Yoast, Rank Math):** keyword targeting, sitemaps, meta tags and technical SEO, which get your posts ranked in the searches AI engines run.
 
-**AEO plugin (Visibly AI):** optimizes for AI citation — content structure, schema markup, llms.txt, AI-specific signals.
-
-The two tools are complementary. Think of your SEO plugin as the foundation and your AEO plugin as the AI search layer on top.
+**AEO plugin (Visibly AI):** bot access, question matching and evidence, which get your posts cited once they are found.
 
 ## How long does it take to AEO-optimize a WordPress post?
 
-For a new post written with AEO in mind from the start, 10–15 minutes of additional structure work. For an existing post, 20–30 minutes to rework headings, add direct answers, and attach schema markup.
-
-The fastest wins are always: convert declarative headings to questions, add a short direct answer under each heading, and attach FAQ schema to any post that has a question-and-answer structure.
+For an existing post, 15 to 30 minutes: set the question, match it in the title and first paragraph, write one paragraph that answers it fully, and add two statistics with sources and a quote or cited source. Checking bot access is a one-time job for the whole site.
 
 ## Summary
 
-An AEO plugin for WordPress helps your content get cited by ChatGPT, Perplexity, and Google AI Overviews by checking and improving the structural signals AI engines use to extract answers. It is a different tool from an SEO plugin — and as AI search grows, it is becoming just as important.
-
-Visibly AI is the only WordPress plugin built specifically for AEO. The free version scores your content on 10 signals live in Gutenberg and generates your llms.txt automatically. You can install it in two minutes from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/).
+An AEO plugin for WordPress checks whether AI engines can reach your posts and whether each post answers a specific question with evidence they can quote. Visibly AI does this for free in the editor, on 10 signals drawn from the 2026 research. Install it from the [WordPress plugin directory](https://wordpress.org/plugins/visibly-ai/).

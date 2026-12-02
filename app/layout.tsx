@@ -6,7 +6,7 @@ const GA_ID = 'G-5BCK8QB8DP'
 
 export const metadata: Metadata = {
   title: 'Visibly AI — SEO for the AI Search Era',
-  description: 'Optimize your WordPress content for Google, ChatGPT Search, and Perplexity. llms.txt, schema markup, AI-powered suggestions, and GSC insights — all in one plugin.',
+  description: 'Get your WordPress content found and cited by Google, ChatGPT Search, and Perplexity. A research-backed AI visibility score, AI search bot checks, AI-powered suggestions and GSC insights in one plugin.',
   metadataBase: new URL('https://www.getvisiblyai.com'),
   verification: {
     google: 'TiDYTAeZ4mAJ8ogLj2_2k2tIlaujyViqhEOpJvwncEE',

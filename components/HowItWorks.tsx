@@ -2,19 +2,19 @@ const STEPS = [
   {
     number: '01',
     title: 'Install the free plugin',
-    description: 'Download from WordPress.org and activate. Your llms.txt is generated immediately. No API key, no account, no setup.',
+    description: 'Download from WordPress.org and activate. No API key, no account, no setup.',
     note: 'Free forever',
   },
   {
     number: '02',
     title: 'See your Visibility Score',
-    description: 'Open any post in Gutenberg. The Visibly AI sidebar shows your score out of 100 with a breakdown of all 10 signals — and exactly what to fix for each one.',
+    description: 'Open any post in Gutenberg. Set the question the post answers. The Visibly AI sidebar scores it out of 100 on 10 research-backed signals and shows exactly what to fix.',
     note: 'Instant, per post',
   },
   {
     number: '03',
     title: 'Get AI-powered suggestions',
-    description: 'Upgrade to Pro and hit "Analyze with AI". Claude reads your post, checks your failing signals, and writes the exact text to paste in — in seconds.',
+    description: 'Upgrade to Pro and hit "Analyze with AI". Claude reads your post, checks your failing signals, and writes the exact text to paste in, in seconds.',
     note: 'Pro feature',
   },
 ]

@@ -25,9 +25,10 @@ const PLANS = [
     ctaHrefAnnual:  'https://wordpress.org/plugins/visibly-ai/',
     highlighted: false,
     features: [
-      'llms.txt auto-generator',
-      'Schema markup wizard (FAQ, HowTo, Article)',
-      'Visibility scorer — 10 signals, 0–100',
+      'Visibility scorer: 10 research-backed signals, 0–100',
+      'AI search bot check',
+      'Schema markup wizard (Article, FAQ, HowTo)',
+      'llms.txt generator',
       'Meta description editor',
       'Gutenberg sidebar integration',
       'Unlimited posts',
